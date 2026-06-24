@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+@source "../src/**/*.{ts,tsx}";
+
+body {
+  background: #0F0F0F;
+  color: #FFFFFF;
+  -webkit-font-smoothing: antialiased;
+}
+
+input:focus {
+  outline: none;
+  border-color: rgba(251, 146, 60, 0.6) !important;
+  box-shadow: 0 0 0 3px rgba(251, 146, 60, 0.1);
+}
+
+input[type='number']::-webkit-inner-spin-button,
+input[type='number']::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+}
